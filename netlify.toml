@@ -1,0 +1,6 @@
+# The site is a plain static site (HTML, CSS, vanilla JS) committed as a zip archive.
+# There is no framework or package manager; the build only unpacks the archive
+# into the folder Netlify publishes.
+[build]
+  command = "rm -rf dist && unzip -o -q TrackWorld-Netlify.zip -d dist"
+  publish = "dist"
